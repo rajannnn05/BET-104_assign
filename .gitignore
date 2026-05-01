@@ -2,7 +2,6 @@
 pdb_inputs/
 stride_work/
 windows/
-analysis/
 
 # Snakemake
 .snakemake/
